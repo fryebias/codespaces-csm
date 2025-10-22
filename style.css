@@ -1,0 +1,6 @@
+.loadout{
+    display: flex;
+    justify-content:space-evenly;
+    padding: 50px;
+ font-family: "Bebas Neue", sans-serif;
+}
