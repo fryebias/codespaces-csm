@@ -1,6 +1,57 @@
-.loadout{
+body{ 
+    background-color: black;
+    size:1000px
+}
+
+.dante{
+    height:800px;
+    width:500px;
+    transition: all 0.5s ease-out;
+}
+
+@font-face {
+  font-family: MistralG; 
+  src: url(OPTIMistral-Graff.otf); 
+}
+h1{
+    color:white;
+    font-family: MistralG;
+    font-size:150px;
+    display:flex;
+    justify-content:center;
+     text-shadow:
+            0 0 5px #fff, /* Inner white glow */
+            0 0 10px #e8233a, /* Outer glow layer 1 (magenta) */
+            0 0 20px #e8233a, /* Outer glow layer 2 (magenta) */
+            0 0 30px #e8233a; /* Outer glow layer 3 (magenta) */
+}
+
+.dante:hover{
+      transition: all 0.5s ease-in;
+    width:550px;
+    height:850px;
+    
+}
+
+  .vergil{
+ height:850px;
+    width:700px;
+     transform: scaleX(-1);
+    transition: all 0.5s ease-out;
+     position: relative;
+        top: -20px;  /* Moves 20px up from its normal position */
+        left: 30px;  /* Moves 30px right from its normal position */
+    
+}
+
+.brothers{
     display: flex;
-    justify-content:space-evenly;
-    padding: 50px;
- font-family: "Bebas Neue", sans-serif;
+    justify-content: space-evenly;
+}
+
+.vergil:hover{
+        transition: all 0.5s ease-in;
+    width:800px;
+    height:900px;
+
 }
